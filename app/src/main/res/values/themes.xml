@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.QuickDial" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.QuickDial.Launcher" parent="@android:style/Theme.NoDisplay">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+</resources>

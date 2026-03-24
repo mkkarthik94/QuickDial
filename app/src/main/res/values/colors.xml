@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="popup_scrim_transparent">#00000000</color>
+    <color name="popup_background">#121212</color>
+    <color name="key_primary">#FF9D00</color>
+    <color name="key_primary_light">#D97706</color>
+    <color name="key_secondary">#F4F4F4</color>
+    <color name="app_icon_tile">#3A424D</color>
+    <color name="app_label">#F1F1F1</color>
+    <color name="contact_fallback_bg">#1FAFD4</color>
+    <color name="setup_success">#1FA95B</color>
+    <color name="setup_success_text">#DDF7E8</color>
+</resources>

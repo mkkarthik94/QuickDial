@@ -1,0 +1,56 @@
+# Android/IntelliJ/Gradle typical ignores
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+captures/
+output.json
+
+# Build outputs
+build/
+app/build/
+
+# Keystore files
+keystore/
+*.jks
+*.keystore
+
+# Generated files
+app/generated/
+app/intermediates/
+app/.cxx/
+app/.externalNativeBuild/
+
+# Misc
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Ignore PrivacyPage build output
+PrivacyPage/build/
+
+# Ignore node_modules if any JS tooling is used
+node_modules/
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+keystore.properties
+/keystore
+.gradle-local
+.gradle-user

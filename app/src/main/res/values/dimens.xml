@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="popup_width">320dp</dimen>
+    <dimen name="popup_top_margin">72dp</dimen>
+    <dimen name="popup_bottom_margin">96dp</dimen>
+    <dimen name="app_item_width">100dp</dimen>
+    <dimen name="app_icon_size">66dp</dimen>
+</resources>
